@@ -4,6 +4,7 @@ import './globals.css';
 import portfolioData from '@/data/portfolio.json';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import ThemeSwitcher from '@/components/ThemeSwitcher';
+import Navbar from '@/components/Navbar';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -52,6 +53,7 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
         <div className="fixed inset-0 pointer-events-none z-[9999] opacity-[0.03] mix-blend-overlay bg-[url('https://grainy-gradients.vercel.app/noise.svg')]" />
         
         <ThemeProvider initialTheme={theme as any}>
+          <Navbar />
           {children}
           <ThemeSwitcher />
         </ThemeProvider>
