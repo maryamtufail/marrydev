@@ -1,0 +1,186 @@
+{
+  "profile": {
+    "name": "Maryam Tufail",
+    "lastName": "Tufail.",
+    "title": "Senior Frontend Engineer",
+    "email": "maryamtufail78@gmail.com",
+    "phone": "+92 (309) 6026089",
+    "website": "marrydev.com",
+    "github": "https://github.com/maryamtufail",
+    "linkedin": "https://linkedin.com/in/maryamtufaill",
+    "location": "Pakistan · Open to Remote",
+    "summary": "Senior Frontend Engineer with 6+ years of experience building fast, accessible, and scalable web and mobile applications. Specialized in React, Next.js, TypeScript, and React Native, with strong expertise in component architecture, Core Web Vitals optimization, design systems, and integrating REST/GraphQL APIs into production frontends. Experienced leading distributed frontend teams and owning delivery from design handoff through launch in fully remote, cross-functional environments.",
+    "yearsOfExp": "6+",
+    "activeUsers": "300K+",
+    "perfIncrease": "48%",
+    "contractImpact": "$2M+"
+  },
+  "theme": {
+    "primary": "#18181b",
+    "accent": "#a1a1aa",
+    "highlight": "#34d399",
+    "background": "#ffffff",
+    "text": "#18181b"
+  },
+  "skills": [
+    {
+      "category": "Frontend & Frameworks",
+      "items": ["React.js", "Next.js", "React Native", "Flutter", "JavaScript", "TypeScript", "Tailwind CSS", "Shadcn/ui", "Radix UI"]
+    },
+    {
+      "category": "State & Performance",
+      "items": ["Redux Toolkit", "TanStack Query", "Core Web Vitals", "SSR/SSG/ISR", "Code Splitting", "Bundle Optimization"]
+    },
+    {
+      "category": "API Integration",
+      "items": ["REST APIs", "GraphQL", "Shopify API", "Firebase", "Contentful CMS", "Node.js", "Express.js"]
+    },
+    {
+      "category": "Tools & Testing",
+      "items": ["Figma", "Git/GitHub", "Vite", "Webpack", "Jest", "Cypress", "Storybook", "Docker"]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Aiby",
+      "role": "Frontend Engineer",
+      "period": "Feb 2026 – Present",
+      "location": "Remote · Miami, Florida",
+      "description": [
+        "Led UX direction for multiple live consumer apps, from research and competitive analysis through Figma design review and developer handoff.",
+        "Built and maintained Next.js web experiences for Aiby products, including chaton.ai, focusing on performance, SEO, and cross-browser consistency.",
+        "Coordinated design-to-development workflows across simultaneous app projects, acting as the main point of contact for product quality.",
+        "Supported App Store Optimization efforts, including screenshot design and metadata, for the mobile app portfolio.",
+        "Researched market opportunities and competitor products, translating findings into product briefs and design direction for the team."
+      ]
+    },
+    {
+      "company": "Learnigo",
+      "role": "Senior Frontend Engineer",
+      "period": "Jan 2025 – Feb 2026",
+      "location": "Remote · US-based",
+      "description": [
+        "Led frontend architecture for the React web app and React Native mobile app (iOS/Android), guiding decisions on scalability and UI consistency.",
+        "Integrated SCORM 1.2 into the frontend to enable LMS compatibility across the platform, integrating with backend REST APIs.",
+        "Reduced page load time from 4.2s to 2.2s through code splitting and lazy loading.",
+        "Built a shared component library with React, Storybook, and Tailwind CSS, standardizing UI and speeding up new feature development.",
+        "Implemented responsive, accessible (a11y) interfaces across web and mobile for a consistent experience for students, teachers, and administrators."
+      ]
+    },
+    {
+      "company": "Sapphire Solutions",
+      "role": "Senior Frontend Engineer",
+      "period": "Sep 2023 – Jan 2025",
+      "location": "Remote · US-based",
+      "description": [
+        "Led a distributed team of 8 frontend developers, standardizing component structure and code review across concurrent client projects.",
+        "Built an enterprise analytics dashboard (React.js, TanStack Table, Recharts) with a custom Tailwind CSS and shadcn/ui design system.",
+        "Developed a Next.js marketing site integrating Contentful CMS via REST APIs, achieving a 95+ Lighthouse performance score.",
+        "Built a Next.js e-commerce storefront using ISR/SSG rendering and GraphQL Shopify API integration, improving load speed and conversions.",
+        "Architected a cross-platform Electron.js desktop application with offline-first architecture, IPC messaging, and local SQLite storage."
+      ]
+    },
+    {
+      "company": "IKS Logics",
+      "role": "Frontend Engineer",
+      "period": "Jan 2022 – Sep 2023",
+      "location": "Remote · Lahore, Pakistan",
+      "description": [
+        "Built and maintained the React.js frontend for managemydojo, integrating with backend REST APIs for attendance, billing, and scheduling data.",
+        "Developed attendance tracking, belt progression, payment reminders, and a parent portal used by schools, students, and instructors.",
+        "Designed and built interactive Twine engagement games used in customer campaigns to support trial-to-paid conversion.",
+        "Redesigned the company website with a focus on Core Web Vitals, improving performance scores and organic traffic.",
+        "Partnered with designers and product managers to translate Figma designs into production-ready, pixel-perfect React components."
+      ]
+    },
+    {
+      "company": "MedCare MSO",
+      "role": "Frontend Engineer",
+      "period": "Mar 2019 – Dec 2021",
+      "location": "On-site · Lahore, Pakistan",
+      "description": [
+        "Built SEO-optimized React.js pages for the company's public-facing marketing site.",
+        "Created HIPAA-aware contact forms and specialty landing pages, integrating with internal CRM and billing systems via REST APIs.",
+        "Implemented schema markup, Core Web Vitals optimization, and A/B testing to grow organic traffic over time.",
+        "Managed on-page SEO strategy, including technical SEO and content structure, alongside frontend delivery."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "iScanner",
+      "category": "Utility & AI App",
+      "impact": "Live iOS/Android",
+      "tags": ["Next.js", "Flutter", "Figma", "UX Direction"],
+      "description": "Document scanning and file management app for iOS & Android with AI-powered features.",
+      "longDescription": "iScanner is a top-tier consumer utility app featuring document scanning, text recognition (OCR), and PDF editing. I led the UX direction, Figma review, and App Store launch support for the product, coordinating workflows between designers and cross-functional engineering teams to ensure pixel-perfect delivery and an optimal onboarding experience.",
+      "features": [
+        "AI-powered document edge detection and perspective correction",
+        "Robust text recognition (OCR) supporting 20+ languages",
+        "Next.js web integration supporting account synchronization",
+        "App Store Optimization (ASO) and user lifecycle marketing funnels"
+      ],
+      "link": "https://aiby.com/iscanner"
+    },
+    {
+      "title": "ChatOn",
+      "category": "AI Assistant",
+      "impact": "Live Web App",
+      "tags": ["Next.js", "Flutter", "AI APIs", "SEO Optimization"],
+      "description": "AI chatbot and smart assistant built to run seamlessly across web, iOS, and Android.",
+      "longDescription": "ChatOn is an advanced smart assistant powered by leading AI models. I developed the Next.js web application at chaton.ai, prioritizing top-tier performance, SEO, schema markups, and cross-browser consistency, while aligning UX standards through design reviews and release management.",
+      "features": [
+        "Next.js App Router with optimized server-side rendering (SSR)",
+        "High-fidelity responsive UI with animations and transitions",
+        "Structured SEO markups driving organic traffic growth",
+        "Integrated ChatGPT and AI APIs for real-time conversation flows"
+      ],
+      "link": "https://chaton.ai"
+    },
+    {
+      "title": "Themify",
+      "category": "Personalization App",
+      "impact": "App Store Launch",
+      "tags": ["Flutter", "Figma", "UX Design", "ASO"],
+      "description": "Phone personalization application featuring custom themes, widgets, and icon packs.",
+      "longDescription": "Themify is a popular personalization application designed to customize mobile screens. I led the product's UX direction, collaborated closely with visual designers on screen specifications, and facilitated the App Store launch by validating asset consistency and interactive states.",
+      "features": [
+        "Custom widget previews and configuration flows",
+        "Live screen theme generation and interactive setups",
+        "Asset optimization pipelines reducing overall app size",
+        "Seamless integration with iOS WidgetKit and Android Widget APIs"
+      ],
+      "link": "https://aiby.com/themify"
+    },
+    {
+      "title": "ipyramids",
+      "category": "E-commerce",
+      "impact": "40% Faster Loads",
+      "tags": ["Next.js", "GraphQL", "Shopify API", "ISR/SSG"],
+      "description": "High-conversion headless e-commerce storefront with ISR/SSG resulting in faster page loads.",
+      "longDescription": "ipyramids is a premium e-commerce storefront built for high-performance retail. By leveraging Next.js's Incremental Static Regeneration (ISR), we were able to serve product pages with the speed of static files while maintaining real-time inventory accuracy. The frontend communicates with a headless Shopify backend via GraphQL.",
+      "features": [
+        "Headless Shopify integration via GraphQL",
+        "Incremental Static Regeneration for 2000+ products",
+        "Custom-built cart and checkout flow",
+        "Advanced SEO optimization with dynamic metadata"
+      ],
+      "link": "https://ipyramids.com"
+    },
+    {
+      "title": "managemydojo",
+      "category": "Operations SaaS",
+      "impact": "35% Admin Reduction",
+      "tags": ["React.js", "REST APIs", "SaaS Dashboard"],
+      "description": "Centralized platform for martial arts schools across Japan, managing attendance and billing.",
+      "longDescription": "managemydojo is a specialized ERP system tailored for martial arts academies. Operating in the Japanese market, the platform handles student enrollment, attendance tracking, automated billing, and scheduling. The real-time attendance features allow school instructors to manage daily activities with ease.",
+      "features": [
+        "Real-time student attendance tracking",
+        "Automated subscription billing and payment reminders",
+        "Multi-language support (English and Japanese)",
+        "Tablet-optimized dashboard for on-site use"
+      ],
+      "link": "https://managemydojo.com"
+    }
+  ]
+}
