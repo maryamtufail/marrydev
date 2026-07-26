@@ -18,55 +18,52 @@ export type Font = {
   className: string;
 };
 
+
 export const themes: Theme[] = [
   {
-    name: 'Zinc',
-    primary: '#18181b',
-    accent: '#a1a1aa',
-    highlight: '#34d399',
-    background: '#ffffff',
-    text: '#18181b',
+    name: 'Allen',
+    primary: '#25615c',
+    accent: '#7eada7',
+    highlight: '#3c625d',
+    background: '#eaeeec',
+    text: '#163735',
   },
   {
-    name: 'Teal',
-    primary: '#0d9488',
-    accent: '#5eead4',
-    highlight: '#f59e0b',
-    background: '#f0fdfa',
-    text: '#115e59',
+    name: 'Marry',
+    primary: '#e5484d',
+    accent: '#ec8184',
+    highlight: '#c35e61',
+    background: '#FFF9FC',
+    text: '#5F1142',
+  },
+  
+  {
+    name: 'Hifx',
+    primary: '#561d77',
+    accent: '#a57fbb',
+    highlight: '#7f5895',
+    background: '#FBFAFF',
+    text: '#32145D',
   },
   {
-    name: 'Blue',
-    primary: '#2563eb',
-    accent: '#93c5fd',
-    highlight: '#f43f5e',
-    background: '#eff6ff',
-    text: '#1e3a8a',
-  },
-  {
-    name: 'Orange',
-    primary: '#ea580c',
-    accent: '#fdba74',
-    highlight: '#06b6d4',
-    background: '#fff7ed',
-    text: '#7c2d12',
-  },
-  {
-    name: 'Purple',
-    primary: '#7c3aed',
-    accent: '#c4b5fd',
-    highlight: '#10b981',
-    background: '#f5f3ff',
-    text: '#4c1d95',
-  },
-  {
-    name: 'Rose',
-    primary: '#e11d48',
-    accent: '#fda4af',
-    highlight: '#0ea5e9',
-    background: '#fff1f2',
-    text: '#881337',
-  }
+  name: 'Hamzi',
+  primary: '#1d7730',
+  accent: '#7db888',
+  highlight: '#9bc2a2',
+  background: '#FFFDFC',
+  text: '#0a3113',
+},
+{
+  name: 'Hmd',
+  primary: '#e57600',
+  accent: '#fac273',
+  highlight: '#dd9a3d',
+  background: '#FFFDFC',
+  text: '#3B1D0A',
+},
+
+
+
 ];
 
 export const fonts: Font[] = [
